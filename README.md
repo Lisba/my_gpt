@@ -1,6 +1,6 @@
 # MyGPT
 
-Implementación educativa de GPT-2 pequeño basada en el Colab original. Carga pesos preentrenados y genera texto con muestreo top-k.
+Implementación educativa de GPT-2 small basado en mi avance educativo relacionado a IA y ML. Carga pesos preentrenados y genera texto con muestreo top-k.
 
 ## Instalación
 
@@ -37,4 +37,4 @@ El dispositivo automático elige CUDA, MPS (Apple Silicon) o CPU según su dispo
 - `src/mygpt/generation.py`: generación de tokens.
 - `src/mygpt/cli.py`: argumentos y ejecución.
 
-La atención usa una máscara causal: cada token solo puede atender a tokens anteriores. El Colab original definía esa máscara pero no la aplicaba, por lo que los resultados pueden diferir. El modelo preentrenado es principalmente en inglés.
+La atención usa una máscara causal: cada token solo puede atender a tokens anteriores. El modelo preentrenado es principalmente en inglés.
